@@ -1,5 +1,128 @@
-*{
+/* ======================
+    Global Style
+====================== */
+
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    font-family: "Host Grotesk", sans-serif;
 }
+.container {
+    max-width: 1200px;
+    margin: auto;
+}
+:root{
+    --primary-color: #E8BA2E;
+    --secondary-color: #A73131;
+}
+.general-btn{
+    background-color:var(--primary-color) ;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+/* ======================
+    Navigation
+====================== */
+nav {
+    box-shadow: 0px 1px 5px rgba(0, 0, 0, 0.128);
+}
+.navigation {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+.left-side{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+.menu ul{
+    list-style-type: none;
+    display: flex;
+    gap: 20px;
+}
+
+
+
+
+
+/* ======================
+    Header
+====================== */
+header{
+    background-image: url("./Hero-background.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    border-radius: 15px;
+}
+.hero-section{
+    padding: 150px 0px 100px;
+}
+.hero-section>h1{
+    font-size: 4rem;
+    font-weight: 900;
+    line-height: 4rem;
+
+    color: #ffffff;
+}
+.hero-section>p{
+    width: 50%;
+    padding: 20px 0px;
+    color: #ffffff;
+}
+.hero-section{
+    display: inline-block;
+}
+
+
+
+
+/* ======================
+    Counter
+====================== */
+.counter{
+    background-color: var(--primary-color);
+    margin: 10px;
+}
+.counter-section{
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    text-align: center;
+}
+.counter-section p{
+    font-size: 0.8rem;
+    color: #000102;
+}
+.counter-section h1{
+    font-size: 3rem;
+    font-weight: bold;
+}
+
+
+
+/* ======================
+    Explore Host Cities
+====================== */
+/* ======================
+    Matches to circle
+====================== */
+
+
+
+
+
+
+/* ======================
+    Footer
+====================== */

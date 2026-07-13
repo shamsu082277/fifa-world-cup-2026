@@ -150,13 +150,56 @@ header{
 .city-content ul{
     padding: 0px 20px;
 }
-
-
-
 /* ======================
     Matches to circle
 ====================== */
+.matches-section{
+    padding: 40px 0px;
+}
+.matches{
+    box-shadow: 1px 1px 5px rgba(0, 0, 0, 0.256);
+    border-radius: 10px;
+    padding: 40px;
+}
+.matches-title{
+    margin-bottom: 20px;
+}
+.matches-title>h2{
+    margin-bottom: 10px;
+}
+.matches-title>p{
+    color:#505F76;
+}
 
+/* table style start */
+.matches-table table,
+.matches-table th,
+.matches-table td {
+    border: 1px solid #ccc;
+}
+
+.matches-table table {
+    border-collapse: collapse;
+    width: 100%;
+}
+.matches-table th{
+    background-color: var(--secondary-color);
+    color: #ffffff;
+    padding: 15px;
+}
+.matches-table td{
+    padding: 15px;
+}
+.match-date{
+    display: flex;
+    gap: 30px;
+    color: var(--secondary-color);
+    font-weight: 600;
+}
+.match{
+    font-weight: 700;
+}
+/* table style end */
 
 
 

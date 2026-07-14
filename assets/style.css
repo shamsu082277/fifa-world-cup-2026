@@ -154,7 +154,7 @@ header{
     Matches to circle
 ====================== */
 .matches-section{
-    padding: 40px 0px;
+    padding: 40px 0px 80px;
 }
 .matches{
     box-shadow: 1px 1px 5px rgba(0, 0, 0, 0.256);
@@ -206,5 +206,89 @@ header{
 
 
 /* ======================
+    Match Ticket price
+====================== */
+.match-ticket-seciton{
+    padding: 80px 0px;
+}
+.match-ticket-header{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+}
+.match-ticket-subtitle{
+    color: var(--primary-color);
+    font-size: bold;
+}
+.match-ticket-title{
+    font-size: 3rem;
+}
+.match-ticket-price{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 40px 0px;
+}
+.all-ticket{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    padding: 40px;
+    box-shadow: 1px 1px 5px rgba(0, 0, 0, 0.146);
+    border-radius: 10px;
+}
+.all-ticket img{
+    width: 100px;
+    background-color: rgba(0, 0, 0, 0.05);
+    padding: 15px;
+    border-radius: 100%;
+}
+.ticket-name{
+    font-size: 2rem;
+}
+.gold-ticket{
+    border: 2px solid var(--primary-color);
+}
+/* ======================
     Footer
 ====================== */
+footer{
+    background-color:#000102;
+}
+.footer-top{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 20px;
+    cursor: pointer;
+}
+.social-media i{
+    color: #ffffff;
+    font-size: 2rem;
+}
+.social-media i:hover{
+    color: var(--primary-color);
+    font-size: 2rem;
+}
+
+.divider{
+    border: none;
+    border-top: 1px solid #ffffff6e;
+}
+
+.footer-bottom{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    font-weight: 400;
+    color: #ffffff6e;
+}
+.footer-bottom div{
+    display: flex;
+    gap: 20px;
+}
+/* Footer style end */
